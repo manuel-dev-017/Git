@@ -1,0 +1,23 @@
+* 2453090 Agregando 2 parrafos
+*   2a8b171 Resolviendo el conflicto en estaciones del año con fecha de inicio
+|\  
+| * e40f39b Agregando las estaciones del año
+* | 7103695 Agregando estaciones del año con fecha de inicio
+|/  
+*   cad6e26 Resolviendo conflicto merge main/html en el documento index.html
+|\  
+| * 09ea84e Agregando index.js al index.html
+* | d7e9782 Agregando style.css al index.html
+* |   1a781f2 Merge branch 'js'
+|\ \  
+| * | f76a48d Creando index.js
+* | | a439cc7 Creando style.css
+| |/  
+|/|   
+* | f3a4578 Creando index.html
+|/  
+* 274be56 Ignorando archivos .exe
+* b90523f Add MIT License to the project
+* 8dbb801 Agregando más contenido al README
+* 23ae497 Agregando contenido inicial al README
+* 66aa22f Primer commit 😀

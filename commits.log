@@ -1,0 +1,98 @@
+commit 24530908f4cc4af8bf8950c4e4db30115f7de310
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 23:10:12 2026 -0500
+
+    Agregando 2 parrafos
+
+commit 2a8b1714e5c5b9978602f1f4f831e2feffa9c774
+Merge: 7103695 e40f39b
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 17:40:07 2026 -0500
+
+    Resolviendo el conflicto en estaciones del año con fecha de inicio
+
+commit 7103695e49c846190da73a8c1c567f9ca78cb429
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 17:22:29 2026 -0500
+
+    Agregando estaciones del año con fecha de inicio
+
+commit e40f39b54d1a57752911167265f0b44db478de38
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 17:22:29 2026 -0500
+
+    Agregando las estaciones del año
+
+commit cad6e26f9d59ef50f9576fbe11b291622228a1f9
+Merge: d7e9782 09ea84e
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 15:59:39 2026 -0500
+
+    Resolviendo conflicto merge main/html en el documento index.html
+
+commit 09ea84ebcd0626180c1392c145902a3706ca3126
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 15:48:43 2026 -0500
+
+    Agregando index.js al index.html
+
+commit d7e9782bcb8bd0dd5b2a08e1da9af3f0884d71f4
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 15:43:05 2026 -0500
+
+    Agregando style.css al index.html
+
+commit 1a781f2e8c4a8eead89b25b3b4aa73d620aa3056
+Merge: a439cc7 f76a48d
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 14:06:17 2026 -0500
+
+    Merge branch 'js'
+
+commit f76a48dae73be946744934b59465563a6e98bcea
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 14:01:22 2026 -0500
+
+    Creando index.js
+
+commit a439cc72a79a1c416510853228f8b2e99dc5a2ed
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 13:56:20 2026 -0500
+
+    Creando style.css
+
+commit f3a45783e5d81eb5fb8730384e26afc0d8214de3
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 13:50:28 2026 -0500
+
+    Creando index.html
+
+commit 274be563ee0206f1df94fcdf9754e7ddfa86ba5f
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 12:20:08 2026 -0500
+
+    Ignorando archivos .exe
+
+commit b90523fd91688f788d3abb9328d5afdff8ac0651
+Author: Manuel <manuel.arias.professional@gmail.com>
+Date:   Wed Dec 2 11:46:06 2026 -0500
+
+    Add MIT License to the project
+
+commit 8dbb80110e146186d29f0b5da2c9621c0e6e5d72
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Tue Dec 1 22:29:11 2026 -0500
+
+    Agregando más contenido al README
+
+commit 23ae497fb41b789b82f7abf84493142535c262ee
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Tue Dec 1 22:16:14 2026 -0500
+
+    Agregando contenido inicial al README
+
+commit 66aa22f4c87f656c556ade8cc205342486cc4140
+Author: manuel_arias <manuel.arias.professional@gmail.com>
+Date:   Tue Dec 1 22:12:01 2026 -0500
+
+    Primer commit 😀
